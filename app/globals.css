@@ -20,7 +20,9 @@
 }
 
 body {
-  background: var(--background);
+  background: radial-gradient(1200px 600px at 50% 0%, rgba(0, 180, 255, 0.12), transparent 60%),
+    radial-gradient(900px 500px at 80% 20%, rgba(255, 120, 0, 0.10), transparent 55%),
+    #06070b;
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
